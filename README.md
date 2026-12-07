@@ -11,9 +11,12 @@ Le code du logiciel n'est pas ici, et aucune donnée personnelle non plus.
 
 ## Installer
 
-1. Ouvrez la page **[Releases](../../releases/latest)** et téléchargez le fichier `FinanceLocale-<version>.zip`.
-2. Décompressez-le dans un dossier de votre choix.
-3. Lancez `FinanceLocale.exe`.
+1. Téléchargez l'installateur : **[FinanceLocale-installation.exe](../../releases/latest/download/FinanceLocale-installation.exe)** (toujours la dernière version).
+2. Lancez-le : aucun droit administrateur n'est demandé. Finance locale s'ajoute au menu Démarrer (et au Bureau si vous le voulez)
+   et apparaît dans « Applications installées » de Windows.
+3. Pour le désinstaller : Paramètres de Windows › Applications. **Vos données sont conservées** sur l'ordinateur.
+
+Sans installateur : téléchargez `FinanceLocale-<version>.zip` sur la page **[Releases](../../releases/latest)**, décompressez-le, puis lancez `FinanceLocale.exe`.
 
 Le logiciel n'a pas encore de certificat de signature Windows. Au premier lancement, Windows peut afficher
 « Windows a protégé votre ordinateur » : cliquez sur **Informations complémentaires**, puis **Exécuter quand même**.
@@ -33,5 +36,13 @@ Pour cela, il lit seulement le petit fichier `latest.json` de la dernière versi
 
 | Fichier | Rôle |
 |---|---|
+| `FinanceLocale-installation.exe` | l'installateur, pour une première installation (depuis la 1.2.2) |
 | `FinanceLocale-<version>.zip` | le logiciel complet, prêt à fonctionner |
 | `latest.json` | le numéro de version, les nouveautés, la taille, l'empreinte et la signature du `.zip` |
+
+## Historique des versions
+
+Le détail de chaque version (nouveautés et corrections) est sur sa page : **[toutes les versions](../../releases)**.
+
+- **[1.2.2](../../releases/tag/v1.2.2)** (7 décembre 2026) : installateur, espaces avec code PIN, tutoriel, raccourcis clavier ; 4 corrections.
+- **[1.2.1](../../releases/tag/v1.2.1)** (4 décembre 2026) : mises à jour depuis le logiciel, sécurité renforcée.
