@@ -8,11 +8,11 @@ Finance locale lit vos relevés bancaires, range vos dépenses par catégorie et
 Gratuit, sans compte à créer, sans publicité : **vos relevés et vos montants ne quittent jamais votre ordinateur.**
 
 <p align="center">
-  <a href="../../releases/latest/download/FinanceLocale-installation.exe"><b>⬇️&nbsp;&nbsp;Télécharger Finance locale pour Windows</b></a><br>
+  <a href="../../releases/latest/download/FinanceLocale-installation.exe"><b>Télécharger Finance locale pour Windows</b></a><br>
   <sub>Windows 10 ou 11 · environ 60 Mo · gratuit · toujours la dernière version</sub>
 </p>
 
-> [!IMPORTANT]
+> [!NOTE]
 > **Windows va afficher un avertissement au moment d'installer : c'est normal.**
 > Finance locale n'a pas encore de *certificat de signature* (un certificat payant, environ 200 € par an pour un particulier).
 > Sans lui, Windows ne connaît pas l'éditeur et affiche « Windows a protégé votre ordinateur ».
@@ -87,7 +87,7 @@ Le navigateur peut prévenir que ce fichier « n'est pas fréquemment téléchar
 
 <p align="center"><img src="images/installation/01-telechargement.png" alt="L'avertissement du navigateur et le bouton pour conserver le fichier" width="375"></p>
 
-> [!TIP]
+> [!NOTE]
 > Avant d'ouvrir le fichier, vous pouvez [vérifier qu'il est sain](#vérifier-que-le-fichier-est-sain) en une minute.
 
 ### Étape 2 : l'avertissement de Windows
@@ -184,10 +184,10 @@ Si vous trouvez Finance locale ailleurs, ne le téléchargez pas.
 
 ### Ce que le logiciel ne fait jamais
 
-- ❌ envoyer vos relevés, vos montants, vos comptes ou votre nom sur Internet ;
-- ❌ se connecter à votre banque ou vous demander vos identifiants bancaires ;
-- ❌ mesurer votre utilisation : aucune télémétrie, aucune statistique, aucune publicité ;
-- ❌ vous demander de créer un compte.
+- envoyer vos relevés, vos montants, vos comptes ou votre nom sur Internet ;
+- se connecter à votre banque ou vous demander vos identifiants bancaires ;
+- mesurer votre utilisation : aucune télémétrie, aucune statistique, aucune publicité ;
+- vous demander de créer un compte.
 
 ### Les seules connexions, et ce qu'elles envoient
 
@@ -308,8 +308,8 @@ même démarche, **Informations complémentaires**, puis **Exécuter quand même
 
 Directement depuis le logiciel, en bas du menu de gauche :
 
-- 💡 **Suggérer une modification** ;
-- 🛠️ **Signaler un problème**.
+- **Suggérer une modification** ;
+- **Signaler un problème**.
 
 Le message est préparé pour vous et s'envoie depuis votre propre messagerie (Gmail, Outlook.com ou celle de votre ordinateur).
 
