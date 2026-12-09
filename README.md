@@ -319,6 +319,7 @@ Le message est préparé pour vous et s'envoie depuis votre propre messagerie (G
 
 Le détail de chaque version (nouveautés, corrections, empreintes, analyse antivirus) est sur sa page : **[toutes les versions](../../releases)**.
 
+- **[1.2.4](../../releases/tag/v1.2.4)** (9 décembre 2026) : le logiciel s'ouvre agrandi, F11 pour le plein écran ; sur portable, les pages tiennent dans la largeur de l'écran, le menu de gauche se réduit tout seul et la molette défile aussi sur le côté ; fenêtres et messages toujours entièrement accessibles sur petit écran.
 - **[1.2.3](../../releases/tag/v1.2.3)** (8 décembre 2026) : suggérer une modification, signaler un problème et les envoyer en un clic ; licence d'utilisation ; la mise à jour depuis le logiciel fonctionne (depuis la 1.2.1 ou la 1.2.2 : installer avec l'installateur).
 - **[1.2.2](../../releases/tag/v1.2.2)** (7 décembre 2026) : installateur, espaces avec code PIN, tutoriel, raccourcis clavier ; 4 corrections.
 - **[1.2.1](../../releases/tag/v1.2.1)** (4 décembre 2026) : mises à jour depuis le logiciel, sécurité renforcée.
