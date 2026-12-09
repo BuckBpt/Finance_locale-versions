@@ -1,5 +1,7 @@
 # Finance locale
 
+> **English:** free personal-finance software for Windows 10/11 that keeps all your data on your computer. [Download the installer](../../releases/latest/download/FinanceLocale-installation.exe) (the app and the installer also run in English; this page is in French). Windows may show "Windows protected your PC" because the software is not yet code-signed: click **More info**, then **Run anyway**.
+
 **Vos comptes, clairs et rangés. Sur votre ordinateur, et nulle part ailleurs.**
 
 Finance locale lit vos relevés bancaires, range vos dépenses par catégorie et vous montre où va votre argent.
